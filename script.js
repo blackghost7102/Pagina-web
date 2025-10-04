@@ -37,7 +37,7 @@ function sendWhatsApp() {
     const message = document.getElementById('message').value;
     
     // IMPORTANTE: Reemplaza con tu número de WhatsApp (formato internacional sin +)
-    const phoneNumber = '51957711767';
+    const phoneNumber = '51 957711767';
     const whatsappMessage = `Hola, soy ${name}. ${message}`;
     const whatsappLink = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(whatsappMessage)}`;
     
@@ -657,4 +657,5 @@ if (menuToggle && navbar) {
             icon.classList.add('fa-bars');
         }
     });
+
 }
